@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "paradis",
+  "version": "1.0.0",
+  "name": "Paradis Panel",
+  "description": "Panneau F6 pour personnaliser le jeu",
+  "environment": "client",
+  "entrypoints": { "client": ["fr.paradis.Paradis"] },
+  "mixins": ["paradis.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "fabric-api": "*", "java": ">=21" }
+}

@@ -1,0 +1,18 @@
+PARADIS - installation (Minecraft Java 1.21.1)
+
+1) PACK DE TEXTURES
+   Copie Paradis_v7_1.21.1.zip (sans le décompresser) dans .minecraft/resourcepacks
+   puis Options > Packs de ressources. Retire la v6.
+
+2) MOD F6 (à compiler une fois, gratuit, via GitHub)
+   - Crée un dépôt sur github.com.
+   - Envoie TOUT le contenu du dossier "mod", y compris le dossier caché .github.
+   - Onglet Actions > build > attends la coche verte > télécharge "paradis-panel".
+   - Installe Fabric Loader pour 1.21.1 + Fabric API.
+   - Mets les deux .jar (Fabric API et paradis-panel, pas celui en -sources) dans .minecraft/mods.
+
+Touches : F6 = panneau, C (maintenu) = zoom.
+Si la compilation affiche une croix rouge, envoie le message d'erreur.
+
+Note : l'heure, la météo et l'éclairage sont des effets visuels chez toi.
+Sur un serveur, vérifie que les mods de ce type (tout éclairé, hitboxes) sont autorisés.

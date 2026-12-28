@@ -1,2 +1,2 @@
-# modPardisev2
-monmodminecraftffff
+# paradisemod
+monmodeparadis
